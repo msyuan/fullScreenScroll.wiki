@@ -1,0 +1,2 @@
+Welcome to the fullScreenScroll wiki!
+fullScreenScroll是一个最简单的鼠标全屏滚动效果的代码。
